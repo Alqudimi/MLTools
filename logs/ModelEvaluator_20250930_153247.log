@@ -1,0 +1,7 @@
+2025-09-30 15:32:47 - ModelEvaluator - INFO - Evaluating classification model...
+2025-09-30 15:32:47 - ModelEvaluator - INFO - Evaluation Results:
+2025-09-30 15:32:47 - ModelEvaluator - INFO -   accuracy: 0.7850
+2025-09-30 15:32:47 - ModelEvaluator - INFO -   precision: 0.7859
+2025-09-30 15:32:47 - ModelEvaluator - INFO -   recall: 0.7850
+2025-09-30 15:32:47 - ModelEvaluator - INFO -   f1: 0.7841
+2025-09-30 15:32:47 - ModelEvaluator - INFO -   roc_auc: 0.9256

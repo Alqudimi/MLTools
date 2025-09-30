@@ -1,0 +1,49 @@
+{
+  "random_state": 42,
+  "n_jobs": -1,
+  "verbose": true,
+  "preprocessing": {
+    "handle_missing": "smart",
+    "missing_threshold": 0.8,
+    "encode_categorical": "smart",
+    "scale_numerical": "standard",
+    "remove_outliers": "smart",
+    "outlier_threshold": 0.02,
+    "feature_selection": "comprehensive",
+    "pca_variance": 0.95
+  },
+  "splitting": {
+    "test_size": 0.2,
+    "validation_size": 0.1,
+    "stratify": true,
+    "shuffle": true,
+    "cv_folds": 5,
+    "cv_strategy": "stratified"
+  },
+  "modeling": {
+    "scoring": "f1_weighted",
+    "cv": 5,
+    "n_iter": 100,
+    "optimization_method": "optuna",
+    "enable_ensemble": true,
+    "timeout_per_model": 3600
+  },
+  "evaluation": {
+    "metrics": [
+      "accuracy",
+      "precision",
+      "recall",
+      "f1",
+      "roc_auc"
+    ],
+    "generate_plots": true,
+    "save_artifacts": true,
+    "compute_confidence_intervals": true
+  },
+  "visualization": {
+    "interactive": true,
+    "save_plots": true,
+    "plot_style": "seaborn",
+    "dpi": 300
+  }
+}

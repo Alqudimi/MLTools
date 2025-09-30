@@ -1,0 +1,13 @@
+2025-09-30 15:29:29 - DataProcessor - INFO - Loaded DataFrame with shape (200, 11)
+2025-09-30 15:29:29 - DataProcessor - INFO - Data Analysis:
+2025-09-30 15:29:29 - DataProcessor - INFO -   Shape: (200, 11)
+2025-09-30 15:29:29 - DataProcessor - INFO -   Numerical features: 11
+2025-09-30 15:29:29 - DataProcessor - INFO -   Categorical features: 0
+2025-09-30 15:29:29 - DataProcessor - INFO -   Datetime features: 0
+2025-09-30 15:29:29 - DataProcessor - INFO -   Missing values: 0
+2025-09-30 15:29:29 - DataProcessor - INFO - Starting preprocessing pipeline...
+2025-09-30 15:29:29 - DataProcessor - INFO - Missing values handled using strategy: smart
+2025-09-30 15:29:29 - DataProcessor - INFO - Scaled 10 numerical features using robust
+2025-09-30 15:29:29 - DataProcessor - INFO - Outliers handled
+2025-09-30 15:29:29 - DataProcessor - INFO - Preprocessing complete
+2025-09-30 15:29:29 - DataProcessor - INFO - Data split: train=140, test=60
