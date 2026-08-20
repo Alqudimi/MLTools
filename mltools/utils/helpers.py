@@ -160,8 +160,10 @@ def handle_missing_values(
     for col in df.columns:
         if df[col].isnull().sum() > 0:
             if is_numeric_dtype(df[col]):
-                df[col].fillna(df[col].median(), inplace=True)
+                df[col] = df[col].fillna(df[col].median())
             else:
-                df[col].fillna(df[col].mode()[0] if len(df[col].mode()) > 0 else 'missing', inplace=True)
+                mode_values = df[col].mode()
+                fill_value = mode_values.iloc[0] if len(mode_values) > 0 else 'missing'
+                df[col] = df[col].fillna(fill_value)
     
     return df

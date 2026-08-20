@@ -65,12 +65,18 @@ class ClusteringSystem:
         if n_clusters_range is None:
             n_clusters_range = range(2, min(11, len(X) // 10))
         
+        if n_clusters_range is None or len(list(n_clusters_range)) == 0:
+            raise ValueError(
+                f"Cannot derive a valid cluster range for {len(X)} samples. "
+                "Pass an explicit n_clusters_range with at least one value."
+            )
+        
         if algorithms is None:
             algorithms = ['kmeans', 'hierarchical', 'gmm']
         
         X_scaled = StandardScaler().fit_transform(X)
         
-        for algorithm in algorithms:
+        for algorithm in [alg.lower() for alg in algorithms]:
             self.logger.info(f"Testing {algorithm}...")
             
             if algorithm == 'kmeans':
