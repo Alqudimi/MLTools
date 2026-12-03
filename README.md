@@ -26,6 +26,7 @@ A professional, scalable machine learning library with modular architecture for 
 - **Confusion matrices** and classification reports
 - **ROC AUC** and other advanced metrics
 - **Performance tracking** and comparison
+- **Visualizations**: Automatic generation of Confusion Matrix, ROC Curve, and Residuals plots
 
 ### 🔍 Exploration
 - **Statistical summaries** and data profiling
@@ -78,10 +79,11 @@ classifier.fit(X_train, y_train, tune_hyperparameters=True)
 # Make predictions
 y_pred = classifier.predict(X_test)
 
-# Evaluate
+# Evaluate with visualization
 evaluator = ModelEvaluator()
-metrics = evaluator.evaluate_classification(y_test, y_pred)
+metrics = evaluator.evaluate_classification(y_test, y_pred, y_pred_proba=classifier.predict_proba(X_test), plot=True)
 evaluator.print_report()
+# Plots are saved in the 'plots/' directory
 ```
 
 ### Clustering Example
